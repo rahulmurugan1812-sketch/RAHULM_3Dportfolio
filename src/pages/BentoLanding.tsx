@@ -84,9 +84,8 @@ function BentoCard({
   return (
     <div
       onClick={onClick}
-      className={`group relative rounded-[24px] bg-[#141417] border border-white/[0.07] hover:border-white/[0.14] transition-all duration-300 shadow-xl shadow-black/40 overflow-hidden flex flex-col justify-between ${
-        onClick ? 'cursor-pointer' : ''
-      } ${className}`}
+      className={`group relative rounded-[24px] bg-[#141417] border border-white/[0.07] hover:border-white/[0.14] transition-all duration-300 shadow-xl shadow-black/40 overflow-hidden flex flex-col justify-between ${onClick ? 'cursor-pointer' : ''
+        } ${className}`}
     >
       <div className="absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-transparent via-white/[0.08] to-transparent pointer-events-none" />
       {children}
@@ -244,7 +243,7 @@ export default function BentoLanding() {
                     </p>
 
                     <h3 className="text-base sm:text-lg font-bold text-white mt-0.5 leading-tight">
-                      MAYA Projects
+                      3D Projects
                     </h3>
                   </div>
 
