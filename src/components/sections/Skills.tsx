@@ -18,7 +18,7 @@ const sections = [
     color: 'text-blue-400',
     bg: 'bg-blue-500/10',
     border: 'border-blue-500/25',
-    skillIds: ['maya', 'modeling', 'uvmapping', 'texturing', 'substance', 'unity', 'photoshop'],
+    skillIds: ['maya', 'modeling', 'uvmapping', 'texturing', 'substance', 'unity', 'photoshop', 'animationrigging'],
   },
   {
     id: 'technical',
