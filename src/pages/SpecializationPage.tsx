@@ -32,7 +32,7 @@ const skills: SkillItem[] = [
       'UV mapping and unwrapping',
       'Basic lighting, shading, and rendering',
       '3D environment and object visualization',
-      'Animation rigging'
+      'Animation and rigging'
     ],
     color: 'text-blue-400',
     bgColor: 'bg-blue-500/10'
