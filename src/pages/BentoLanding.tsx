@@ -148,7 +148,7 @@ export default function BentoLanding() {
                   </h1>
 
                   <p className="text-xs sm:text-[13px] text-zinc-400 mt-2 leading-relaxed">
-                    Experienced in concept development, modeling, clean topology, UV unwrapping, PBR texturing, and final rendering using Autodesk Maya and Adobe Substance 3D Painter.
+                    Experienced in concept development, modeling, clean topology, UV unwrapping, PBR texturing, animation rigging, and final rendering using Autodesk Maya and Adobe Substance 3D Painter.
                   </p>
                 </div>
 

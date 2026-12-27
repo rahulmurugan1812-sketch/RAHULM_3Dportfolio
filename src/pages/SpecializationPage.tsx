@@ -31,7 +31,8 @@ const skills: SkillItem[] = [
       'Polygon modeling and clean topology',
       'UV mapping and unwrapping',
       'Basic lighting, shading, and rendering',
-      '3D environment and object visualization'
+      '3D environment and object visualization',
+      'Animation rigging'
     ],
     color: 'text-blue-400',
     bgColor: 'bg-blue-500/10'

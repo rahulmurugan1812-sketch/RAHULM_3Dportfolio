@@ -68,6 +68,7 @@ export const artistProfile: ArtistProfile = {
     { id: 'texturing', name: 'Texturing', category: '3d', proficiency: 82 },
     { id: 'substance', name: 'Adobe Substance 3D Painter', category: '3d', proficiency: 75 },
     { id: 'photoshop', name: 'Adobe Photoshop', category: '3d', proficiency: 80 },
+    { id: 'animationrigging', name: 'Animation Rigging', category: '3d', proficiency: 80 },
     { id: 'unity', name: 'Unity', category: '3d', proficiency: 75 },
 
     { id: 'python', name: 'Python', category: 'technical', proficiency: 85 },
